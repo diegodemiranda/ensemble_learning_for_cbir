@@ -15,3 +15,9 @@ ensemble-learning-for-cbir = "ensemble_learning_for_cbir:main"
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "scikit-learn>=1.10.0",
+    "torch>=2.15.0",
+]
